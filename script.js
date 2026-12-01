@@ -880,10 +880,10 @@
       setTimeout(() => { t.remove(); add(parts); }, reduceMotion ? 150 : delay);
     };
     const answers = [
-      [/\b(quote|price|pricing|cost|budget|estimate)/i, ['Happy to scope it. Most projects start with a free 30-minute call where we map goals, users and timeline. Send a short brief to ', mail('hello@kasinfotech.com', 'Project quote'), ' and we reply within one working day.']],
+      [/\b(quote|price|pricing|cost|budget|estimate)/i, ['Happy to scope it. Most projects start with a free 30-minute call where we map goals, users and timeline. Send a short brief to ', mail('hello@kasinfotech.com.np', 'Project quote'), ' and we reply within one working day.']],
       [/\b(services?|offer|what do you)/i, ['Four things, done as one system: ', { b: 'custom software' }, ', ', { b: 'web & mobile apps' }, ', ', { b: 'cloud & DevOps' }, ' and ', { b: 'AI & automation' }, '. Which one is closest to what you need?']],
-      [/\b(careers?|jobs?|hiring|intern)/i, ['We hire engineers, designers and interns in Kathmandu year-round. Send your CV and a link to something you built to ', mail('careers@kasinfotech.com', 'Application'), '.']],
-      [/\b(human|person|call|talk|meet)/i, ['Of course. Email ', mail('hello@kasinfotech.com'), ' with a time that suits you and someone from the team will set up a call. We overlap with Asian, European and US mornings.']],
+      [/\b(careers?|jobs?|hiring|intern)/i, ['We hire engineers, designers and interns in Kathmandu year-round. Send your CV and a link to something you built to ', mail('careers@kasinfotech.com.np', 'Application'), '.']],
+      [/\b(human|person|call|talk|meet)/i, ['Of course. Email ', mail('hello@kasinfotech.com.np'), ' with a time that suits you and someone from the team will set up a call. We overlap with Asian, European and US mornings.']],
       [/\b(ai|chatbots?|llms?|gpt|nepali|automation|ocr)\b/i, 'We build assistants that understand Nepali and English, plus document automation for invoices, forms and IDs. We usually start with one workflow, measure it, then expand.'],
       [/\b(apps?|mobile|ios|android|website|web|e-?commerce)\b/i, 'We design and build websites and iOS/Android apps, including payments with eSewa, Khalti and Fonepay. Do you have designs already, or should we start with discovery?'],
       [/\b(cloud|aws|azure|gcp|servers?|devops|hosting|kubernetes)\b/i, 'We handle migrations, CI/CD, monitoring and cost tuning on AWS, Azure and Google Cloud. Every client gets KAS Pulse to see uptime and deploys in real time.'],
@@ -891,7 +891,7 @@
     ];
     function respond(text) {
       const hit = answers.find(([re]) => re.test(text));
-      reply(hit ? hit[1] : ['Thanks! The fastest way to a detailed answer is ', mail('hello@kasinfotech.com'), '. Tell us a little about the project and we reply within one working day.']);
+      reply(hit ? hit[1] : ['Thanks! The fastest way to a detailed answer is ', mail('hello@kasinfotech.com.np'), '. Tell us a little about the project and we reply within one working day.']);
     }
     ['Get a quote', 'Our services', 'Careers', 'Talk to a human'].forEach((c) => {
       const b = h('button', { type: 'button' }, c);
