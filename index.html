@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>KAS Infotech | Software, Web, Cloud &amp; AI Company in Kathmandu, Nepal</title>
+  <meta name="description" content="KAS Infotech is a Kathmandu-based technology company building custom software, web and mobile apps, cloud infrastructure and AI for businesses in Nepal and worldwide." />
+  <meta name="theme-color" content="#FAFAF7" />
+  <meta property="og:title" content="KAS Infotech | Software, Web, Cloud &amp; AI from Kathmandu" />
+  <meta property="og:description" content="Software, web, cloud and AI, engineered as one system. Based in Kathmandu, building for Nepal and the world." />
+  <meta property="og:image" content="assets/img/himal-peaks.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Decide on the preloader before first paint to avoid a flash.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem('kas-intro') === '1'; } catch (e) {}
+      if (reduce || seen || window.innerWidth < 768) d.classList.add('no-intro');
+    })();
+  </script>
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="kasBlue" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#7A83FF" />
+        <stop offset=".55" stop-color="#5661FF" />
+        <stop offset="1" stop-color="#2B2F8F" />
+      </linearGradient>
+      <linearGradient id="kasPink" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FF006D" />
+        <stop offset="1" stop-color="#90278E" />
+      </linearGradient>
+    </defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".16"/><path d="M7.5 12.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.3 8.4 3 5 6.3 5c2 0 3.3 1.1 3.9 2.2h3.6C14.4 6.1 15.7 5 17.7 5 21 5 22.7 8.4 21.2 11.4 19 15.6 12 20 12 20z" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M5 12h12M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z" fill="currentColor"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" fill="currentColor" opacity=".7"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="M20 11.5 12 19.5a5 5 0 0 1-7-7l8-8a3.3 3.3 0 0 1 4.7 4.7l-8 8a1.7 1.7 0 0 1-2.4-2.4l7.3-7.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3.6h2.8V21H14v-9h2.8l.4-3.5z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="kas-mark" viewBox="0 0 48 48">
+      <rect x="5" y="6" width="9" height="36" rx="2" fill="url(#kasPink)"/>
+      <path d="M17 24 34.5 6H45L27.5 24 45 42H34.5z" fill="url(#kasBlue)"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Preloader: logo draws itself, then the curtain lifts -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="pl-lockup">
+      <svg class="pl-mark" viewBox="0 0 48 48">
+        <rect class="pl-p pl-pink" pathLength="1" x="5" y="6" width="9" height="36" rx="2" />
+        <path class="pl-p pl-blue" pathLength="1" d="M17 24 34.5 6H45L27.5 24 45 42H34.5z" />
+      </svg>
+      <span class="pl-word"><b>kas</b>infotech</span>
+    </div>
+    <div class="pl-bar"><span></span></div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#top" aria-label="KAS Infotech home">
+      <svg class="logo-mark" width="30" height="30"><use href="#kas-mark"/></svg>
+      <span class="logo-word"><b>kas</b>infotech</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="#capabilities">Services</a>
+      <a class="nav-link" href="#pulse">Pulse</a>
+      <a class="nav-link" href="#work">Work</a>
+      <a class="nav-link" href="#cases">Case Studies</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#blog">Insights</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="nav-end">
+      <a class="nav-cta" href="#contact" data-magnetic>
+        <span class="nav-cta-dot" aria-hidden="true"></span>Start a project
+      </a>
+      <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <svg width="24" height="24"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <div class="drawer-top">
+      <a class="nav-logo" href="#top" aria-label="KAS Infotech home">
+        <svg class="logo-mark" width="30" height="30"><use href="#kas-mark"/></svg>
+        <span class="logo-word"><b>kas</b>infotech</span>
+      </a>
+      <button class="drawer-close" type="button" aria-label="Close menu"><svg width="24" height="24"><use href="#i-close"/></svg></button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile">
+      <a href="#capabilities">Services<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+      <a href="#pulse">Pulse<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+      <a href="#work">Work<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+      <a href="#cases">Case Studies<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+      <a href="#about">About<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+      <a href="#blog">Insights<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+      <a href="#contact">Contact<svg width="20" height="20"><use href="#i-chev-r"/></svg></a>
+    </nav>
+    <a class="btn-primary drawer-cta" href="mailto:hello@kasinfotech.com">hello@kasinfotech.com</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-orbs" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+      <canvas class="hero-globe" aria-hidden="true"></canvas>
+
+      <div class="hero-copy">
+        <h1 class="hero-eyebrow">A Kathmandu technology company built to power yours.</h1>
+        <p class="hero-headline">We live in a world<br />run on <em>software.</em></p>
+        <p class="hero-sub">A full-service software company in Kathmandu, building for Nepali businesses and teams worldwide that refuse to settle for off-the-shelf. Software, web, cloud and AI, engineered as one system.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact" data-magnetic><span>Start a project</span><svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+          <a class="btn-ghost" href="#work"><span>See the work</span><svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="hero-social">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="hero-rating">4.9 across 80+ client reviews</span>
+          <span class="divider" aria-hidden="true"></span><span class="platform">Clutch</span>
+          <span class="divider" aria-hidden="true"></span><span class="platform">GoodFirms</span>
+          <span class="divider" aria-hidden="true"></span><span class="platform">Google</span>
+        </div>
+      </div>
+
+      <!-- 3D ring of selected work: drag, flick, or use the arrows -->
+      <div class="arch" aria-roledescription="carousel" aria-label="Selected work">
+        <div class="arch-stage">
+          <div class="arch-ring" id="archRing"></div>
+        </div>
+        <div class="arch-nav">
+          <button class="round-btn" type="button" data-arch="-1" aria-label="Previous project"><svg width="20" height="20"><use href="#i-chev-l"/></svg></button>
+          <span class="arch-hint">Drag to explore</span>
+          <button class="round-btn" type="button" data-arch="1" aria-label="Next project"><svg width="20" height="20"><use href="#i-chev-r"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement" aria-label="Our approach">
+      <p class="statement-text" data-words>Over a decade in Kathmandu and more than 150 shipped products have shaped our approach around four core pillars: software, web &amp; mobile, <span class="acc">cloud infrastructure</span> and AI, engineered as one cohesive system.</p>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="cap" id="capabilities">
+      <header class="cap-head">
+        <span class="section-label">What we do</span>
+        <h2 class="cap-title">Software, web, cloud and AI, engineered as one system.</h2>
+      </header>
+
+      <!-- 01 Software -->
+      <article class="cap-row">
+        <span class="cap-wm" aria-hidden="true">01</span>
+        <div class="cap-copy reveal">
+          <span class="cap-num">01 / 04</span>
+          <h3 class="cap-name">Custom Software</h3>
+          <p class="cap-desc">Software is how modern businesses actually run. When it's built around your process, instead of forcing your process around it, everything downstream gets faster.
+
+From ERPs and internal tools to SaaS platforms and APIs, we design, build and maintain systems your team actually wants to use.</p>
+          <ul class="cap-tags">
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>ERP &amp; Business Systems</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>SaaS Platforms</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>APIs &amp; Integrations</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Legacy Modernization</li>
+          </ul>
+          <a class="cap-link" href="#contact">Learn more<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="cap-media">
+          <div class="cap-frame" data-tilt>
+            <img class="frame-bg" src="assets/img/code-editor.jpg" alt="" loading="lazy" />
+            <div class="scene scene-code" data-depth>
+              <div class="editor" data-layer="30">
+                <div class="win-bar"><i></i><i></i><i></i><span>orders.service.ts</span></div>
+                <pre class="code" aria-label="Example TypeScript code"><code><span class="ln"><span class="c">// Charge a cart in NPR and write it to the ledger</span></span>
+<span class="ln"><span class="k">export async function</span> <span class="f">placeOrder</span>(cart: <span class="t">Cart</span>) {</span>
+<span class="ln">  <span class="k">const</span> total = <span class="f">sum</span>(cart.items);</span>
+<span class="ln">  <span class="k">const</span> payment = <span class="k">await</span> khalti.<span class="f">charge</span>({</span>
+<span class="ln">    amount: total, currency: <span class="s">"NPR"</span>,</span>
+<span class="ln">  });</span>
+<span class="ln">  <span class="k">await</span> ledger.<span class="f">record</span>(payment);</span>
+<span class="ln">  <span class="k">return</span> { status: <span class="s">"confirmed"</span>, total };</span>
+<span class="ln">}<span class="caret"></span></span></code></pre>
+              </div>
+              <div class="terminal" data-layer="70">
+                <div class="term-line"><span class="dim">$</span> kas deploy --env production</div>
+                <div class="term-line ok">✓ 248 tests passed <span class="dim">(6.2s)</span></div>
+                <div class="term-line ok">✓ Build complete <span class="dim">(14.8s)</span></div>
+                <div class="term-line ok">✓ Live on ktm-1, sgp-1 <span class="dim">· zero downtime</span></div>
+              </div>
+            </div>
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 Web & Mobile -->
+      <article class="cap-row rev">
+        <span class="cap-wm" aria-hidden="true">02</span>
+        <div class="cap-copy reveal">
+          <span class="cap-num">02 / 04</span>
+          <h3 class="cap-name">Web &amp; Mobile Apps</h3>
+          <p class="cap-desc">Your product is the first thing customers touch and the last thing they forget. It builds trust before a single word is read.
+
+We design and ship fast, accessible websites and native-feeling iOS and Android apps, with strategy, UX and engineering in the same room.</p>
+          <ul class="cap-tags">
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Product Strategy &amp; UX</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>UI / Visual Design</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>iOS &amp; Android</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>E-Commerce &amp; Payments</li>
+          </ul>
+          <a class="cap-link" href="#contact">Learn more<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="cap-media">
+          <div class="cap-frame frame-violet" data-tilt>
+            <div class="scene scene-devices" data-depth>
+              <div class="browser" data-layer="20">
+                <div class="win-bar light"><i></i><i></i><i></i><span>himaltreks.com.np</span></div>
+                <div class="browser-hero">
+                  <img src="assets/img/himal-sunrise.jpg" alt="Sunrise over Himalayan peaks" loading="lazy" />
+                  <div class="bh-nav"><b>Himal Treks</b><span>Treks</span><span>Guides</span><span>Permits</span><em>Book now</em></div>
+                  <div class="bh-copy">
+                    <small>Everest · Annapurna · Langtang</small>
+                    <strong>Trek the Himalayas,<br />booked in minutes.</strong>
+                    <div class="bh-search"><span>Where to?</span><span>Oct 12 – Oct 26</span><em>Search</em></div>
+                  </div>
+                </div>
+              </div>
+              <div class="phone" data-layer="80">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <div class="ph-top"><span>Namaste, Aarati</span><i></i></div>
+                  <div class="ph-balance"><small>Wallet balance</small><strong>NPR 48,250<span>.00</span></strong></div>
+                  <div class="ph-actions"><span>Send</span><span>Pay</span><span>Top up</span><span>Bills</span></div>
+                  <div class="ph-list">
+                    <div><i style="background:#39D98A"></i><span>Salary · Pathao</span><b>+32,000</b></div>
+                    <div><i style="background:#FF006D"></i><span>NEA Electricity</span><b>−1,840</b></div>
+                    <div><i style="background:#5661FF"></i><span>Bhat-Bhateni</span><b>−3,215</b></div>
+                    <div><i style="background:#A88FFF"></i><span>Ncell Recharge</span><b>−500</b></div>
+                  </div>
+                </div>
+              </div>
+              <div class="float-chip" data-layer="120"><svg width="14" height="14"><use href="#i-bolt"/></svg>Lighthouse 98</div>
+            </div>
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 Cloud -->
+      <article class="cap-row">
+        <span class="cap-wm" aria-hidden="true">03</span>
+        <div class="cap-copy reveal">
+          <span class="cap-num">03 / 04</span>
+          <h3 class="cap-name">Cloud &amp; DevOps</h3>
+          <p class="cap-desc">Infrastructure is invisible until it fails. Then it's the only thing anyone talks about.
+
+We migrate, automate and monitor environments on AWS, Azure and Google Cloud, with CI/CD, observability and security built in. Some clients need one server done right. Others serve millions of requests a day. Same discipline either way.</p>
+          <ul class="cap-tags">
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Cloud Migration</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>CI/CD Pipelines</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Monitoring &amp; SRE</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Security &amp; Compliance</li>
+          </ul>
+          <a class="cap-link" href="#contact">Learn more<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="cap-media">
+          <div class="cap-frame" data-tilt>
+            <img class="frame-bg" src="assets/img/server-blue.jpg" alt="" loading="lazy" />
+            <div class="scene scene-cloud" data-depth>
+              <div class="cl-card" data-layer="40">
+                <div class="cl-top">
+                  <div class="cl-hero">
+                    <span class="cl-l">Requests served this month</span>
+                    <span class="cl-v" data-count="48.2" data-suffix="M" data-decimals="1">0</span>
+                    <span class="cl-sub"><svg width="14" height="14"><use href="#i-bolt"/></svg>Autoscaling across 3 regions</span>
+                  </div>
+                  <div class="cl-donut">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                      <circle cx="60" cy="60" r="48" class="d-track"/>
+                      <circle cx="60" cy="60" r="48" class="d-seg" style="--len:.52;--off:0;stroke:#5661FF"/>
+                      <circle cx="60" cy="60" r="48" class="d-seg" style="--len:.30;--off:.52;stroke:#A88FFF"/>
+                      <circle cx="60" cy="60" r="48" class="d-seg" style="--len:.18;--off:.82;stroke:#FF006D"/>
+                    </svg>
+                    <div class="cl-donut-c"><b>99.98%</b><span>Uptime</span></div>
+                  </div>
+                </div>
+                <div class="cl-legend">
+                  <span><i style="background:#5661FF"></i>ktm-1 <b>52%</b></span>
+                  <span><i style="background:#A88FFF"></i>sgp-1 <b>30%</b></span>
+                  <span><i style="background:#FF006D"></i>fra-1 <b>18%</b></span>
+                </div>
+                <div class="cl-grid">
+                  <div><b>182ms</b><span>p95 latency</span></div>
+                  <div><b>214</b><span>Deploys / mo</span></div>
+                  <div><b>11 min</b><span>Mean recovery</span></div>
+                  <div><b>−38%</b><span>Cloud spend</span></div>
+                  <div><b>0</b><span>P1 incidents</span></div>
+                  <div><b>87%</b><span>Test coverage</span></div>
+                </div>
+              </div>
+            </div>
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 AI -->
+      <article class="cap-row rev">
+        <span class="cap-wm" aria-hidden="true">04</span>
+        <div class="cap-copy reveal">
+          <span class="cap-num">04 / 04</span>
+          <h3 class="cap-name">AI &amp; Automation</h3>
+          <p class="cap-desc">AI is the newest lever for leverage. Deployed well, it quietly does the work of another team: answering customers, reading documents, routing requests and surfacing what matters.
+
+We build assistants that speak Nepali and English, automate paperwork-heavy workflows, and connect language models to the data you already own. The right tools, on your data, doing the right jobs.</p>
+          <ul class="cap-tags">
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>AI Chatbots &amp; Agents</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Document &amp; OCR Automation</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Internal Knowledge Search</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Custom LLM Integrations</li>
+          </ul>
+          <a class="cap-link" href="#contact">Learn more<svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="cap-media">
+          <div class="cap-frame frame-magenta" data-tilt>
+            <div class="scene scene-ai" data-depth>
+              <div class="ai-card ai-flow" data-layer="30">
+                <div class="ai-flow-hd"><span class="live-dot"></span><span>Auto-flow</span><em>Live</em></div>
+                <div class="ai-nodes">
+                  <div class="ai-node"><span class="ico"><svg width="16" height="16"><use href="#i-doc"/></svg></span><span class="tx"><b>Invoice received</b><small>Trigger</small></span></div>
+                  <span class="ai-link"></span>
+                  <div class="ai-node"><span class="ico"><svg width="16" height="16"><use href="#i-spark"/></svg></span><span class="tx"><b>Extract fields with OCR</b><small>AI step</small></span></div>
+                  <span class="ai-link"></span>
+                  <div class="ai-node"><span class="ico"><svg width="16" height="16"><use href="#i-db"/></svg></span><span class="tx"><b>Post to ERP ledger</b><small>Action</small></span></div>
+                </div>
+              </div>
+              <div class="ai-card ai-match" data-layer="70">
+                <span class="ai-spark"><svg width="16" height="16"><use href="#i-spark"/></svg></span>
+                <div class="ai-match-tx"><b>Vendor matched</b><span>“Himal Traders Pvt. Ltd.” · 98% confidence</span></div>
+                <div class="ai-match-btns"><span class="ghost">Review</span><span class="solid">Approve</span></div>
+              </div>
+              <div class="ai-card ai-prompt" data-layer="110">
+                <span class="ai-star"><svg width="16" height="16"><use href="#i-spark"/></svg></span>
+                <span class="ai-typed" id="aiTyped">Ask anything in Nepali or English…</span>
+                <span class="ai-ico"><svg width="16" height="16"><use href="#i-clip"/></svg></span>
+                <span class="ai-ico"><svg width="16" height="16"><use href="#i-mic"/></svg></span>
+                <span class="ai-send"><svg width="14" height="14"><use href="#i-send"/></svg></span>
+              </div>
+            </div>
+            <span class="glare" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- PULSE (client dashboard) -->
+    <section class="section pulse dark-band" id="pulse">
+      <div class="section-inner pulse-grid">
+        <div class="pulse-text reveal">
+          <h2 class="pulse-headline">
+            <span class="hl-white">Your systems.</span>
+            <span class="hl-dim">Monitored.</span>
+            <span class="hl-accent">All in one place.</span>
+          </h2>
+          <p class="pulse-desc">KAS Pulse gives every client a live view of their software: uptime, performance, deployments and cloud costs, all in plain language. It's how we stay accountable long after launch day.</p>
+          <div class="pulse-actions">
+            <a class="btn-primary" href="#contact" data-magnetic><span>Explore Pulse</span><svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+            <a class="link-underline" href="#contact">Request a live demo</a>
+          </div>
+        </div>
+        <div class="pulse-mock">
+          <div class="pulse-window" id="pulseWindow">
+            <div class="pw-chrome"><span class="dots"><i></i><i></i><i></i></span><span class="pw-url">pulse.kasinfotech.com</span></div>
+            <div class="pw-screen">
+              <div class="pw-head">
+                <div>
+                  <div class="pw-title">Service Health</div>
+                  <p class="pw-sub">Every service we run for you, in one view. Green means nobody had to think about it today.</p>
+                </div>
+                <span class="pw-live"><i></i>Live</span>
+              </div>
+              <div class="pw-tabs">
+                <div class="pw-tablist" role="tablist" aria-label="Pulse views">
+                  <button role="tab" class="pw-tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-tab="overview">Overview</button>
+                  <button role="tab" class="pw-tab" id="tab-regions" aria-controls="panel-regions" aria-selected="false" tabindex="-1" data-tab="regions">Regions</button>
+                  <button role="tab" class="pw-tab" id="tab-deploys" aria-controls="panel-deploys" aria-selected="false" tabindex="-1" data-tab="deploys">Deploys</button>
+                </div>
+                <!-- Duplicate, styled as "active", clipped to the selected tab: one seamless color transition -->
+                <div class="pw-tablist pw-tablist-active" aria-hidden="true">
+                  <span class="pw-tab">Overview</span><span class="pw-tab">Regions</span><span class="pw-tab">Deploys</span>
+                </div>
+              </div>
+
+              <div class="pw-panel" id="panel-overview" data-panel="overview" role="tabpanel" aria-labelledby="tab-overview">
+                <div class="pw-row"><span class="pw-section">Uptime, last 30 days</span><span class="pw-overall">Overall: 99.98%</span></div>
+                <div class="pw-cards">
+                  <div class="pw-card"><svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="r-track"/><circle cx="32" cy="32" r="26" class="r-fill" style="--p:.9999"/></svg><b class="ring-num">99.99</b><div class="pw-name">API</div><div class="pw-grade">HEALTHY</div>
+                    <div class="pw-bars"><div><span>Latency</span><i style="--w:.92"></i></div><div><span>Errors</span><i style="--w:.97"></i></div><div><span>Saturation</span><i style="--w:.78"></i></div></div></div>
+                  <div class="pw-card"><svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="r-track"/><circle cx="32" cy="32" r="26" class="r-fill" style="--p:.9998"/></svg><b class="ring-num">99.98</b><div class="pw-name">Web</div><div class="pw-grade">HEALTHY</div>
+                    <div class="pw-bars"><div><span>LCP</span><i style="--w:.88"></i></div><div><span>CLS</span><i style="--w:.96"></i></div><div><span>Cache hit</span><i style="--w:.84"></i></div></div></div>
+                  <div class="pw-card"><svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="r-track"/><circle cx="32" cy="32" r="26" class="r-fill" style="--p:.9995"/></svg><b class="ring-num">99.95</b><div class="pw-name">Mobile</div><div class="pw-grade">HEALTHY</div>
+                    <div class="pw-bars"><div><span>Crash-free</span><i style="--w:.99"></i></div><div><span>Cold start</span><i style="--w:.74"></i></div><div><span>Sync</span><i style="--w:.9"></i></div></div></div>
+                  <div class="pw-card"><svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="r-track"/><circle cx="32" cy="32" r="26" class="r-fill" style="--p:1"/></svg><b class="ring-num">100</b><div class="pw-name">Payments</div><div class="pw-grade">HEALTHY</div>
+                    <div class="pw-bars"><div><span>eSewa</span><i style="--w:1"></i></div><div><span>Khalti</span><i style="--w:.98"></i></div><div><span>Fonepay</span><i style="--w:.97"></i></div></div></div>
+                </div>
+                <div class="pw-focus"><b>Focus area:</b> Mobile cold start is the slowest signal this week. We're shipping a lazy-loading fix in Thursday's release.</div>
+              </div>
+
+              <div class="pw-panel" id="panel-regions" data-panel="regions" role="tabpanel" aria-labelledby="tab-regions" hidden>
+                <div class="pw-row"><span class="pw-section">Median response by region</span><span class="pw-overall">4 regions</span></div>
+                <div class="pw-regions">
+                  <div class="pw-region"><span>Kathmandu</span><div class="pw-track"><i style="--w:.22"></i></div><b>38ms</b></div>
+                  <div class="pw-region"><span>Singapore</span><div class="pw-track"><i style="--w:.36"></i></div><b>64ms</b></div>
+                  <div class="pw-region"><span>Frankfurt</span><div class="pw-track"><i style="--w:.62"></i></div><b>121ms</b></div>
+                  <div class="pw-region"><span>N. Virginia</span><div class="pw-track"><i style="--w:.84"></i></div><b>182ms</b></div>
+                  <div class="pw-region"><span>Sydney</span><div class="pw-track"><i style="--w:.55"></i></div><b>104ms</b></div>
+                </div>
+                <div class="pw-focus"><b>Tip:</b> Most of your users are in Nepal and the Gulf. Your nearest edge is already serving 71% of traffic.</div>
+              </div>
+
+              <div class="pw-panel" id="panel-deploys" data-panel="deploys" role="tabpanel" aria-labelledby="tab-deploys" hidden>
+                <div class="pw-row"><span class="pw-section">Recent releases</span><span class="pw-overall">214 this month</span></div>
+                <ul class="pw-deploys">
+                  <li><i class="ok"></i><div><b>v4.18.2 · Checkout retries</b><span>Production · 2 min ago · 41s</span></div><em>Live</em></li>
+                  <li><i class="ok"></i><div><b>v4.18.1 · Nepali date picker</b><span>Production · 3 h ago · 38s</span></div><em>Live</em></li>
+                  <li><i class="warn"></i><div><b>v4.18.0 · Search re-index</b><span>Staging · 6 h ago · rolled back safely</span></div><em class="w">Fixed</em></li>
+                  <li><i class="ok"></i><div><b>v4.17.9 · Fonepay QR refresh</b><span>Production · yesterday · 44s</span></div><em>Live</em></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="section-inner wide">
+        <h2 class="section-headline center" data-words>We build every product like the next one we'll brag about.</h2>
+        <div class="work-grid" id="workGrid"></div>
+        <div class="center-row"><a class="btn-primary" href="#contact" data-magnetic><span>View all projects</span><svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="section" id="cases">
+      <div class="section-inner">
+        <h2 class="section-headline center" data-words>Engineered to scale.<br /> <span class="acc">Built to last.</span></h2>
+        <div class="cs-grid">
+          <a class="cs-card reveal" href="#contact" data-tilt="soft">
+            <span class="cs-tag">Fintech</span>
+            <div class="cs-num" data-count="2.1" data-decimals="1" data-suffix="M">0</div>
+            <div class="cs-unit">Transactions / month</div>
+            <h3 class="cs-title">Digital Wallet Platform</h3>
+            <p class="cs-excerpt">We rebuilt a wallet's core ledger and payment integrations, taking it from peak-hour outages to 2.1 million monthly transactions with sub-second confirmations.</p>
+            <span class="cs-link">Read more <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="cs-card reveal" href="#contact" data-tilt="soft">
+            <span class="cs-tag">Healthcare</span>
+            <div class="cs-num" data-count="64" data-suffix="%">0</div>
+            <div class="cs-unit">Faster patient check-in</div>
+            <h3 class="cs-title">Multi-Specialty Hospital</h3>
+            <p class="cs-excerpt">A unified hospital management system replaced four disconnected tools, cutting check-in time by 64% and giving every doctor one record per patient.</p>
+            <span class="cs-link">Read more <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="cs-card reveal" href="#contact" data-tilt="soft">
+            <span class="cs-tag">Cloud</span>
+            <div class="cs-num" data-count="99.98" data-decimals="2" data-suffix="%">0</div>
+            <div class="cs-unit">Uptime after migration</div>
+            <h3 class="cs-title">National Logistics Network</h3>
+            <p class="cs-excerpt">We moved a courier network's on-premise servers to the cloud with zero downtime, then added autoscaling and monitoring that has held 99.98% uptime since.</p>
+            <span class="cs-link">Read more <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK MARQUEE -->
+    <section class="stack" aria-label="Technologies we work with">
+      <p class="section-label center">Tools we trust</p>
+      <div class="marquee"><div class="marquee-track" data-items="TypeScript,React,Next.js,Node.js,Python,Django,Go,Flutter,Swift,Kotlin,PostgreSQL,Redis"></div></div>
+      <div class="marquee reverse"><div class="marquee-track" data-items="AWS,Azure,Google Cloud,Docker,Kubernetes,Terraform,GitHub Actions,OpenAI,LangChain,eSewa,Khalti,Fonepay"></div></div>
+    </section>
+
+    <!-- KATHMANDU -->
+    <section class="section trust" id="about">
+      <div class="section-inner trust-inner">
+        <div class="trust-copy reveal">
+          <h2 class="trust-h">Based in Kathmandu.<br /><span>Building for Nepal &amp; <span class="nowrap">teams worldwide.</span></span></h2>
+          <p class="trust-p">From Thamel to Lalitpur, we've spent over a decade helping Nepali businesses go digital and helping international teams build with an engineering partner they can trust. Banks, hospitals, schools, startups, e-commerce brands. Close enough to meet over a cup of chiya, and we work across time zones just as closely, so wherever you're based, you get the same team and the same system.</p>
+          <div class="clocks" id="clocks">
+            <div class="clock home" data-tz="Asia/Kathmandu"><span class="city">Kathmandu</span><b class="time">--:--</b><span class="status" id="officeStatus">—</span></div>
+            <div class="clock" data-tz="Australia/Sydney"><span class="city">Sydney</span><b class="time">--:--</b></div>
+            <div class="clock" data-tz="Europe/London"><span class="city">London</span><b class="time">--:--</b></div>
+            <div class="clock" data-tz="America/New_York"><span class="city">New York</span><b class="time">--:--</b></div>
+          </div>
+        </div>
+        <div class="terrain-frame reveal">
+          <img src="assets/img/himal-peaks.jpg" alt="Snow-capped Himalayan peaks under a clear sky" loading="lazy" class="terrain-photo" />
+          <canvas class="terrain" aria-hidden="true"></canvas>
+          <div class="terrain-hud">
+            <span><svg width="14" height="14"><use href="#i-pin"/></svg>27.7172° N, 85.3240° E</span>
+            <span>Kathmandu Valley · 1,400 m</span>
+          </div>
+          <div class="terrain-tag">Drag across to fly the valley</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section blog" id="blog">
+      <div class="section-inner blog-inner">
+        <div class="blog-head">
+          <h2 class="section-headline left">What we're<br /><span class="underline-accent">thinking about.</span></h2>
+          <div class="blog-arrows">
+            <button class="round-btn" type="button" data-blog="-1" aria-label="Previous articles"><svg width="20" height="20"><use href="#i-chev-l"/></svg></button>
+            <button class="round-btn" type="button" data-blog="1" aria-label="Next articles"><svg width="20" height="20"><use href="#i-chev-r"/></svg></button>
+          </div>
+        </div>
+        <div class="blog-track" id="blogTrack" tabindex="0" aria-label="Articles">
+          <a class="blog-card" href="#blog">
+            <div class="blog-media"><img src="assets/img/pay-grocery.jpg" alt="Customer paying with a smartphone at a checkout" loading="lazy" /><span class="badge">Featured</span></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span class="cat">Payments</span><span>Nov 24, 2026</span></div>
+              <h3>Integrating eSewa, Khalti and Fonepay: A Practical Guide for Nepali Businesses</h3>
+              <p>Three wallets, three APIs, one checkout. What to build first, what breaks at scale, and how to reconcile payments without a spreadsheet.</p>
+              <span class="blog-cta">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="blog-card" href="#blog">
+            <div class="blog-media"><img src="assets/img/code-screen.jpg" alt="Code on a laptop screen" loading="lazy" /></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span class="cat">AI</span><span>Nov 12, 2026</span></div>
+              <h3>Can AI Really Understand Nepali? What Works Today and What Doesn't</h3>
+              <p>We tested assistants on real customer questions written in Nepali, Romanized Nepali and mixed English. Here's where they shine and where a human still wins.</p>
+              <span class="blog-cta">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="blog-card" href="#blog">
+            <div class="blog-media"><img src="assets/img/network-rack.jpg" alt="Network equipment in a server rack" loading="lazy" /></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span class="cat">Cloud</span><span>Oct 30, 2026</span></div>
+              <h3>Do You Actually Need Kubernetes? A Plain-Language Guide</h3>
+              <p>Most businesses don't. Some really do. A simple way to decide, and what to run instead if you're not there yet.</p>
+              <span class="blog-cta">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="blog-card" href="#blog">
+            <div class="blog-media"><img src="assets/img/code-monitor.jpg" alt="Program code on a monitor" loading="lazy" /></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span class="cat">Engineering</span><span>Oct 8, 2026</span></div>
+              <h3>Why We Choose Boring Technology for Critical Systems</h3>
+              <p>When a hospital or a bank depends on your code, novelty is a cost. How we pick tools that will still be supported in ten years.</p>
+              <span class="blog-cta">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="blog-card" href="#blog">
+            <div class="blog-media"><img src="assets/img/team-office.jpg" alt="Software team talking in an office" loading="lazy" /></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span class="cat">Culture</span><span>Sep 19, 2026</span></div>
+              <h3>Building a World-Class Engineering Team in Kathmandu</h3>
+              <p>What we've learned hiring, mentoring and keeping great engineers in Nepal, and why the talent here is the best-kept secret in software.</p>
+              <span class="blog-cta">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-pad">
+      <h2 class="footer-state" data-words>Every business runs on software.<br /> <span class="acc">Make yours count.</span></h2>
+      <div class="footer-ctas">
+        <a class="btn-primary" href="mailto:hello@kasinfotech.com?subject=New%20project" data-magnetic><span>Start a project</span><svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        <a class="btn-ghost" href="mailto:hello@kasinfotech.com"><span>hello@kasinfotech.com</span><svg width="16" height="16"><use href="#i-arrow-ur"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <a class="nav-logo" href="#top" aria-label="KAS Infotech home">
+        <svg class="logo-mark" width="28" height="28"><use href="#kas-mark"/></svg>
+        <span class="logo-word"><b>kas</b>infotech</span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#capabilities">Services</a><a href="#pulse">Pulse</a><a href="#work">Work</a><a href="#cases">Case Studies</a><a href="#about">About</a><a href="#blog">Insights</a><a href="#contact">Careers</a>
+      </nav>
+      <div class="footer-soc">
+        <a href="#" aria-label="LinkedIn"><svg width="18" height="18"><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="GitHub"><svg width="18" height="18"><use href="#i-github"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="18" height="18"><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="18" height="18"><use href="#i-instagram"/></svg></a>
+      </div>
+    </div>
+    <address class="footer-nap">KAS Infotech · Kathmandu, Nepal · <a href="mailto:hello@kasinfotech.com">hello@kasinfotech.com</a> · © <span id="year">2026</span></address>
+  </footer>
+
+  <!-- Chat -->
+  <div class="chat" id="chat">
+    <button class="chat-launch" type="button" aria-expanded="false" aria-controls="chatPanel">
+      <span class="chat-dot" aria-hidden="true"></span><span>Chat with us</span>
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat with KAS Infotech" hidden>
+      <div class="chat-head">
+        <div><div class="chat-name">KAS Assistant</div><div class="chat-sub"><span class="live-dot"></span>Usually replies instantly</div></div>
+        <button class="chat-close" type="button" aria-label="Close chat"><svg width="18" height="18"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="chat-body" id="chatBody" aria-live="polite"></div>
+      <div class="chat-chips" id="chatChips"></div>
+      <form class="chat-form" id="chatForm" autocomplete="off">
+        <input type="text" id="chatInput" placeholder="Tell us what you're building…" aria-label="Message" maxlength="400" />
+        <button type="submit" aria-label="Send"><svg width="16" height="16"><use href="#i-send"/></svg></button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
